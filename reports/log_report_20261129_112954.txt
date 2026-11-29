@@ -1,0 +1,14 @@
+===== LOG ANALYSIS REPORT =====
+Generated  : 2026-11-29 11:29:54
+Log file   : sample_data/sample_log.txt
+Total lines: 10
+Errors     : 3
+Warnings   : 2
+------------------------------
+Most recent matching entries (last 5):
+2026-11-29 09:01:12 WARNING Disk usage is 78%
+2026-11-29 09:03:10 ERROR Failed to connect to database
+2026-11-29 09:05:37 WARNING High memory usage detected
+2026-11-29 09:06:50 ERROR Permission denied: /var/data
+2026-11-29 09:08:33 error Timeout while reading file
+==============================

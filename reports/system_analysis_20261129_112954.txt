@@ -1,0 +1,45 @@
+===== SYSTEM ANALYSIS REPORT =====
+Generated : 2026-11-29 11:29:54
+Hostname  : DESKTOP-SJKK64G
+
+--- Top 5 processes by CPU ---
+    PID USER     COMMAND         %CPU %MEM
+     92 root     systemd-udevd    0.0  0.1
+      1 root     systemd          0.0  0.1
+     50 root     systemd-journal  0.0  0.4
+    330 diya_po+ bash             0.0  0.0
+    118 root     networkd-dispat  0.0  0.3
+
+--- Top 5 processes by Memory ---
+    PID USER     COMMAND         %CPU %MEM
+     50 root     systemd-journal  0.0  0.4
+    255 root     unattended-upgr  0.0  0.4
+    118 root     networkd-dispat  0.0  0.3
+      1 root     systemd          0.0  0.1
+     82 systemd+ systemd-resolve  0.0  0.1
+
+--- Service status ---
+Service 'ssh' -> NOT AVAILABLE (not installed)
+Service 'cron' -> ACTIVE
+
+--- Disk utilization (/) ---
+Filesystem : /dev/sdd
+Total      : 1007G
+Used       : 1.6G
+Free       : 955G
+Used %     : 1%
+Status     : OK (threshold 80%)
+
+--- Largest directories in 'sample_data' ---
+52K	sample_data
+20K	sample_data/review
+16K	sample_data/StudentFiles
+8.0K	sample_data/demo_tmp
+
+--- Largest files in 'sample_data' ---
+4.0K	sample_data/sample_log.txt
+4.0K	sample_data/review/old_temp_4.tmp
+4.0K	sample_data/review/old_temp_3.tmp
+4.0K	sample_data/review/old_temp_2.tmp
+4.0K	sample_data/review/old_temp_1.tmp
+==================================

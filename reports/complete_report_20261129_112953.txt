@@ -1,0 +1,79 @@
+===== COMPLETE SYSTEM REPORT =====
+Generated: 2026-11-29 11:29:53
+
+========== LINUX SYSTEM MONITOR ==========
+Time          : 2026-11-29 11:29:54
+Hostname      : DESKTOP-SJKK64G
+Kernel        : Linux 6.18.58.1-microsoft-standard-WSL2
+Uptime        : up 2 hours, 30 minutes
+Load Average  : 0.04 0.08 0.06 (1, 5, 15 min)
+------------------------------------------
+CPU Usage     : 0%
+Memory        : Total 7822MB | Used 531MB | Available 7291MB (6% in use)
+Disk (/)      : Total 1007G | Used 1.6G | Available 955G (1% used)
+------------------------------------------
+Overall Status: NORMAL
+==========================================
+
+===== LOG ANALYSIS REPORT =====
+Generated  : 2026-11-29 11:29:54
+Log file   : sample_data/sample_log.txt
+Total lines: 10
+Errors     : 3
+Warnings   : 2
+------------------------------
+Most recent matching entries (last 5):
+2026-11-29 09:01:12 WARNING Disk usage is 78%
+2026-11-29 09:03:10 ERROR Failed to connect to database
+2026-11-29 09:05:37 WARNING High memory usage detected
+2026-11-29 09:06:50 ERROR Permission denied: /var/data
+2026-11-29 09:08:33 error Timeout while reading file
+==============================
+Report saved to: reports/log_report_20261129_112954.txt
+
+===== SYSTEM ANALYSIS REPORT =====
+Generated : 2026-11-29 11:29:54
+Hostname  : DESKTOP-SJKK64G
+
+--- Top 5 processes by CPU ---
+    PID USER     COMMAND         %CPU %MEM
+     92 root     systemd-udevd    0.0  0.1
+      1 root     systemd          0.0  0.1
+     50 root     systemd-journal  0.0  0.4
+    330 diya_po+ bash             0.0  0.0
+    118 root     networkd-dispat  0.0  0.3
+
+--- Top 5 processes by Memory ---
+    PID USER     COMMAND         %CPU %MEM
+     50 root     systemd-journal  0.0  0.4
+    255 root     unattended-upgr  0.0  0.4
+    118 root     networkd-dispat  0.0  0.3
+      1 root     systemd          0.0  0.1
+     82 systemd+ systemd-resolve  0.0  0.1
+
+--- Service status ---
+Service 'ssh' -> NOT AVAILABLE (not installed)
+Service 'cron' -> ACTIVE
+
+--- Disk utilization (/) ---
+Filesystem : /dev/sdd
+Total      : 1007G
+Used       : 1.6G
+Free       : 955G
+Used %     : 1%
+Status     : OK (threshold 80%)
+
+--- Largest directories in 'sample_data' ---
+52K	sample_data
+20K	sample_data/review
+16K	sample_data/StudentFiles
+8.0K	sample_data/demo_tmp
+
+--- Largest files in 'sample_data' ---
+4.0K	sample_data/sample_log.txt
+4.0K	sample_data/review/old_temp_4.tmp
+4.0K	sample_data/review/old_temp_3.tmp
+4.0K	sample_data/review/old_temp_2.tmp
+4.0K	sample_data/review/old_temp_1.tmp
+==================================
+Report saved to: reports/system_analysis_20261129_112954.txt
