@@ -3,3 +3,6 @@
 2026-11-29 11:21:59 | BACKUP | SUCCESS (/home/diya_poswal98/Linux_Admin_Toolkit/backups/StudentFiles_20261129_112159.tar.gz)
 2026-11-29 11:23:18 | RESTORE | FAILED (invalid choice)
 2026-11-29 11:24:01 | RESTORE | SUCCESS (3 files to /home/diya_poswal98/Linux_Admin_Toolkit/restored/StudentFiles_20261129_094007)
+2026-11-29 11:57:10 | BACKUP | FAILED (source missing)
+2026-11-29 11:59:38 | BACKUP | FAILED (source missing)
+2026-11-29 13:35:10 | RESTORE | SUCCESS (3 files to /home/diya_poswal98/Linux_Admin_Toolkit/restored/StudentFiles_20261129_112159)
