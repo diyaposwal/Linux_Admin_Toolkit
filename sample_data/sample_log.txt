@@ -1,6 +1,10 @@
-2026-11-29 10:00:01 INFO System started
-2026-11-29 10:05:12 WARNING Disk usage high
-2026-11-29 10:10:45 ERROR Failed to connect to database
-2026-11-29 10:15:30 INFO Backup completed
-2026-11-29 10:20:08 ERROR Service timeout
-2026-11-29 10:25:19 WARNING Memory usage above 80%
+2026-11-29 09:00:01 INFO Service started
+2026-11-29 09:01:12 WARNING Disk usage is 78%
+2026-11-29 09:02:45 INFO User login successful
+2026-11-29 09:03:10 ERROR Failed to connect to database
+2026-11-29 09:04:22 INFO Backup completed
+2026-11-29 09:05:37 WARNING High memory usage detected
+2026-11-29 09:06:50 ERROR Permission denied: /var/data
+2026-11-29 09:07:15 INFO Scheduled task executed
+2026-11-29 09:08:33 error Timeout while reading file
+2026-11-29 09:09:41 INFO Service healthy

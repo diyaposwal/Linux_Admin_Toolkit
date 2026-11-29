@@ -1,0 +1,9 @@
+===== LOG ANALYSIS REPORT =====
+Generated  : 2026-11-29 10:06:01
+Log file   : sample_data/empty_log.txt
+Total lines: 0
+Errors     : 0
+Warnings   : 0
+------------------------------
+No error or warning entries found.
+==============================
