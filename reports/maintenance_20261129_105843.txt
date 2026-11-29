@@ -1,0 +1,5 @@
+===== MAINTENANCE REPORT =====
+Generated: 2026-11-29 10:58:43
+------------------------------
+[10:58:43] Scan temp folder (dry run) : SUCCESS (4 eligible)
+[10:58:46] Cleanup temp files : SUCCESS (4 moved to review folder)
